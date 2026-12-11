@@ -11,3 +11,18 @@ azok a _SESSION['user']['interests'] tombbe tarolodjanak el.
 
 planner megcsinalasa: kellene egy kalendar, ahol ki tudunk valasztani egy idosavot, ket nap kozott,
 majd a program kigeneral egy naptarat a ket datum kozott, itt minden egyes napra, lehessen hozzaadni aktivitasokat
+
+
+adatbazist letrehozni, majd a profil letrejottekor, hozzaadni a profilt az adatbazishoz,
+
+megoldani, hogy legyenek csoportok
+
+ahogy a bejelentkezett fioknak az intrestjei valtoznak, ugy valtozzon az adatbazisban az adat is.
+
+profil adatbazis tabla: username, email, insterests[], csoport id, plan id 
+csoport adatbazis tabla: id, benne levo felhasznalok id-ja
+plan adatbazis tabla: id, hany nap, egy bizonyos formatum szerint, a terv
+
+a profil oldalon, legyen mutatva a bejelentkezett felhasznalo fiokjanak az adatait, 
+valamint ha csoportban van a fiok, akkor a csoporttagok kis 
+
