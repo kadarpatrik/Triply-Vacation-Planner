@@ -1,0 +1,7 @@
+phpval, oldd meg hogy a _SESSOION['user'] valtozoba belerakodjanak ezek az adatok:
+1. csinalj legyszives egy uj oldalt, ahol felhasznalot lehet letrehozni:
+-nev,
+-email
+
+2. utana tudj bejelentkezni az interests oldalon a fiokodba, es ott amikre ranyomsz amik vannak intrestek,
+azok a _SESSION['user']['interests'] tombbe tarolodjanak el.
