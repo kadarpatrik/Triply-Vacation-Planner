@@ -12,8 +12,8 @@
     <nav>
         <ul>
             <li><a href="index.php">Home</a></li>
-            <li><a href="interests.php">Interests</a></li>
+            <li><a href="intrests.php">Interests</a></li>
             <li><a href="planner.php">Planner</a></li>
-            <li><a href="profile.php">Profile</a></li>
+            <li><a href="profil.php">Profile</a></li>
         </ul>
     </nav>
