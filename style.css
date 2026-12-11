@@ -1,0 +1,246 @@
+:root {
+  /* Main Theme Colors */
+  --color-primary-dark: #7400b8;    /* Royal Violet - Fő sötét témaszín (pl. header, főszerkezet) */
+  --color-primary: #6930c3;         /* Indigo Bloom - Fő márka/témaszín */
+  --color-primary-light: #5e60ce;   /* Slate Indigo - Világosabb elsődleges árnyalat */
+
+  /* Secondary & Supporting Colors */
+  --color-secondary: #5390d9;       /* Blue Energy - Másodlagos szín (pl. kártyák, másodlagos gombok) */
+  --color-secondary-light: #4ea8de; /* Fresh Sky - Kiegészítő hűvös kék */
+
+  /* Accent & Interactive Colors */
+  --color-accent: #48bfe3;          /* Sky Surge - Kiemelő szín (pl. interaktív elemek, fókusz) */
+  --color-accent-bright: #56cfe1;   /* Strong Cyan - Élénk kiemelő (pl. gombok, call-to-action) */
+
+  /* Highlights & Backgrounds */
+  --color-highlight: #64dfdf;       /* Pearl Aqua - Gyengébb kiemelés / háttérszín elemekhez */
+  --color-highlight-light: #72efdd; /* Turquoise - Világos háttér / badge szín */
+  --color-success: #80ffdb;         /* Aquamarine - Legvilágosabb akcentus / állapotjelző */
+
+  --color-button:rgb(241, 166, 27);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'Plus Jakarta Sans', sans-serif;
+}
+
+nav, footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+    height: 5vh;
+    padding:30px;
+    background: rgba(255, 255, 255, 0.212);
+    box-shadow: 0px 0px 15px 2px black;
+    position: fixed;
+}
+
+
+
+nav ul, footer ul{
+    display:flex;
+    flex-direction: row;
+    gap: 150px;
+    list-style: none;
+}
+
+nav ul a{
+    font-size: 1.5rem;
+    color: whitesmoke;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 5px 20px;
+    border-radius: 20px;
+    box-shadow: 0px 0px 5px 2px black;
+    background:var(--color-primary-light);
+    color: black;
+    transition: .35s;
+}
+
+nav ul a:active{
+    color: whitesmoke;
+}
+
+nav ul a:hover{
+    color: var(--color-highlight);
+    background: #797bf8;
+    box-shadow: 0px 0px 13px 2px black;
+}
+
+
+body{
+    background: var(--color-primary);
+    width: 100vw;
+    height:100vh;
+}
+
+.interestButton{
+    padding: 3px 5px;
+    background: var(--color-button);
+    border: 1px solid rgba(255, 255, 255, 0.315);
+    border-radius: 3px;
+    box-shadow: 2px 2px 2px 1px rgb(0, 0, 0);
+}
+
+.interestButton:hover{
+    background-color:rgb(252, 191, 78) ;
+}
+
+.profileCard{
+    width: 30vw;
+    height: fit-content;
+    box-shadow: 3px 5px 15px 3px black;
+    border-radius: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 15px;
+    background: var(--color-primary-dark);
+}
+
+.profileCard img{
+    max-width: 50%;
+    border-radius: 100%;
+    aspect-ratio: 1 / 1;
+    box-shadow: 0px 5px 10px 3px black;
+    margin-bottom: 10px;
+}
+
+.profileCard h1{
+    text-align: center;
+}
+
+.profileCard hr, .interestCard hr{
+    width: 80%;
+    height: 2px;
+    border-radius: 100%;
+    color: var(--color-accent-bright);
+    margin: 10px auto;
+}
+
+.profileCard ul{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+}
+
+.profileCard ul li{
+    list-style:none;
+}
+
+
+footer{
+    bottom: 0px;
+    font-size: 1.2rem;
+}
+
+.profileContainer{
+    width: 100vw;
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.vr{
+    border-radius: 100px;
+    width: 2px;
+    height: 70%; /* Or 100% if inside a flex container */
+    background-color: var(--color-primary-light, #5e60ce);
+}
+
+.interestContainer{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.topicList{}
+
+.personalTopics{}
+
+.interestCard{
+    width: 30%;
+    height: 70%;
+    text-align: center;
+}
+
+.interestCard ul{
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    flex-direction: row;
+    list-style: none;
+    gap: 10px;
+}
+
+main{
+    padding-top: 60px;
+}
+main h1 {
+  color: var(--color-button);
+  font-size: 5.5rem;
+  margin-bottom: 0.2rem;
+  text-align: center;
+}
+
+main p {
+  color: #e0e0e0;
+  text-align: center;
+  font-size: 1.3rem;
+}
+
+main hr {
+  border: 0;
+  height: 1px;
+  background: linear-gradient(to right, transparent, var(--color-accent, #48bfe3), transparent);
+  margin: 2rem 0;
+}
+
+
+main .featuresList {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+  gap: 1.5rem;
+  padding: 1rem 2.5rem;
+}
+
+
+main .card {
+  background-color: var(--color-primary-dark, #7400b8);
+  border: 1px solid var(--color-primary-light, #5e60ce);
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+main .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(116, 0, 184, 0.4);
+}
+
+main .card h2 {
+  color: var(--color-highlight-light, #72efdd);
+  font-size: 1.3rem;
+  margin-top: 0;
+  margin-bottom: 0.8rem;
+  text-align: left;
+}
+
+main .card p {
+  color: #d1d5db;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  text-align: left;
+}
