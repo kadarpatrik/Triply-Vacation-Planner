@@ -1,6 +1,8 @@
 <?php
 include("page_start.php")
 ?>
+
+<?php if(isset($_SESSION['user'])){ ?>
     <div class="interestContainer">
         <div class=" interestCard">
             <h2>List of Intersts</h2>
@@ -18,7 +20,7 @@ include("page_start.php")
             </ul>
         </div>
     </div>
-            
+<?php }else{header("Location: profile_page.php");} ?>
 <?php    
 include("page_end.php")
 ?>
