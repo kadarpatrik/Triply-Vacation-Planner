@@ -3,12 +3,30 @@ majd a program kigeneral egy naptarat a ket datum kozott, itt minden egyes napra
 
 megoldani, hogy legyenek csoportok
 
-ahogy a bejelentkezett fioknak az intrestjei valtoznak, ugy valtozzon az adatbazisban az adat is.
+    1. a profil oldalon, legyen mutatva a bejelentkezett felhasznalo fiokjanak az adatait, 
+    2. valamint ha csoportban van a fiok, akkor a csoporttagok kis 
 
-a profil oldalon, legyen mutatva a bejelentkezett felhasznalo fiokjanak az adatait, 
-valamint ha csoportban van a fiok, akkor a csoporttagok kis 
+csinalni oldalra egy hamburger menut, ahol a kovetkezo dolgok lennenek: 
+    -make a plan
+    -groups->group oldal, ahol lehetosege lenne a felhasznalonak belepni, vagy letrehozni egy csoportot
+    -logout
+
+
+
+kepernyo teteje menuk:
+-home
+-my plans
+-my group
+-profile/sign up, hogyha nincs bejelentkezve (es akkor ennek ertelmeben az alapertelmezett hasAccount ertek az false)    
+        (ezen az oldalon belul megjelenne a profilkartya, valamint a csoporttagok pfp-je, tovabba egy gomb ahol 
+        szerkeszteni lehet a fiok adatait (username, email, jelszo, pfp [az interest-eket majd mashogy/mashol]))
+
+jelenleg az interests_page.php oldalon, mindig ures a jobb oldali div, ez nem problema, mert majd az egesz at lesza alakitva a profile update oldalon        
+
+legyen lehetoseg torolni a sajat fiokodat
 
 ----------------
 Roli:
 a pages/profile_page.php oldalon legyen megoldva, hogy amikor be van jelentkezve a felhasználó, 
 akkor a saját adatai legyenek megjelenítve, ne a sablon!
+(a sablonnak csak a belso adatait ha atirod akkor az tokeletes.)

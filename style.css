@@ -334,6 +334,10 @@ main .card p {
   text-align: center;
 }
 
+.interestCard #iSubmitButton{ 
+  width: 100%;
+}
+
 .vr {
   width: 1px;
   background-color: var(--border-medium);
