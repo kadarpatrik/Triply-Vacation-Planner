@@ -7,3 +7,8 @@ ahogy a bejelentkezett fioknak az intrestjei valtoznak, ugy valtozzon az adatbaz
 
 a profil oldalon, legyen mutatva a bejelentkezett felhasznalo fiokjanak az adatait, 
 valamint ha csoportban van a fiok, akkor a csoporttagok kis 
+
+----------------
+Roli:
+a pages/profile_page.php oldalon legyen megoldva, hogy amikor be van jelentkezve a felhasználó, 
+akkor a saját adatai legyenek megjelenítve, ne a sablon!
