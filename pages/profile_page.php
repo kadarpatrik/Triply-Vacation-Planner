@@ -45,27 +45,59 @@ include("page_start.php");
 
 
 <?php } else { ?>
+
+    <?php
+    require_once("../db/connection.php");
+
+    $email = $_SESSION['user']['email'];
+
+    $query = "SELECT interests FROM users WHERE email = ?";
+    $stmt = mysqli_prepare($connection, $query);
+
+    $interests = [];
+
+    if ($stmt) {
+        mysqli_stmt_bind_param($stmt, "s", $email);
+        mysqli_stmt_execute($stmt);
+        mysqli_stmt_bind_result($stmt, $interestsString);
+
+        if (mysqli_stmt_fetch($stmt) && !empty($interestsString)) {
+            $interests = array_map('trim', explode(',', $interestsString));
+        }
+
+        mysqli_stmt_close($stmt);
+    }
+    ?>
+
     <!-- ha mar be van jelentkezve: -->
-    <div class="profileContainer">
+     <div class="profileContainer">
         <div class="profileCard">
+
             <img src="../images/stock_pfp.jpg" alt="pfp" title="pfp">
-            <h1>Cat Joe</h1>
+
+            <h1><?php echo htmlspecialchars($_SESSION['user']['username']); ?></h1>
+
+            <p><?php echo htmlspecialchars($_SESSION['user']['email']); ?></p>
+
             <br>
             <h3>Interests</h3>
             <hr>
+
             <ul id="profilePersonalTopics">
-                <li><button class="interestButton">Museum & Art</button></li>
-                <li><button class="interestButton">Fitness & Gym</button></li>
-                <li><button class="interestButton">Photography</button></li>
-                <li><button class="interestButton">Escape Rooms</button></li>
-                <li><button class="interestButton">Historical Sites</button></li>
+                <?php foreach ($interests as $interest) { ?>
+                    <li>
+                        <button class="interestButton">
+                            <?php echo htmlspecialchars($interest); ?>
+                        </button>
+                    </li>
+                <?php } ?>
             </ul>
+
         </div>
     </div>
-<?php }
 
-?>
+<?php } ?>
 
 <?php
-include("page_end.php")
-    ?>
+include("page_end.php");
+?>
