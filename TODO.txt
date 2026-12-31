@@ -11,8 +11,6 @@ csinalni oldalra egy hamburger menut, ahol a kovetkezo dolgok lennenek:
     -groups->group oldal, ahol lehetosege lenne a felhasznalonak belepni, vagy letrehozni egy csoportot
     -logout
 
-
-
 kepernyo teteje menuk:
 -home
 -my plans
@@ -24,6 +22,9 @@ kepernyo teteje menuk:
 jelenleg az interests_page.php oldalon, mindig ures a jobb oldali div, ez nem problema, mert majd az egesz at lesza alakitva a profile update oldalon        
 
 legyen lehetoseg torolni a sajat fiokodat
+
+amikor van egy csoport, es ahhoz csatlakozik egy felhasznalo, akkor a csport osszesitett sulyozott erdeklodesi kore/korei egybol valtozzanak.
+majd minden egyes uj csoporttag csatlakozasakor /es vagy kilepesekor szamolodjon ujra az osszesitett erdeklodesi kor.
 
 ----------------
 Roli:
