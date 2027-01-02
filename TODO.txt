@@ -4,7 +4,7 @@ majd a program kigeneral egy naptarat a ket datum kozott, itt minden egyes napra
 megoldani, hogy legyenek csoportok
 
     1. a profil oldalon, legyen mutatva a bejelentkezett felhasznalo fiokjanak az adatait, 
-    2. valamint ha csoportban van a fiok, akkor a csoporttagok kis 
+    2. valamint ha csoportban van a fiok, akkor a csoporttagok kis profilkepei
 
 csinalni oldalra egy hamburger menut, ahol a kovetkezo dolgok lennenek: 
     -make a plan
@@ -27,7 +27,3 @@ amikor van egy csoport, es ahhoz csatlakozik egy felhasznalo, akkor a csport oss
 majd minden egyes uj csoporttag csatlakozasakor /es vagy kilepesekor szamolodjon ujra az osszesitett erdeklodesi kor.
 
 ----------------
-Roli:
-a pages/profile_page.php oldalon legyen megoldva, hogy amikor be van jelentkezve a felhasználó, 
-akkor a saját adatai legyenek megjelenítve, ne a sablon!
-(a sablonnak csak a belso adatait ha atirod akkor az tokeletes.)

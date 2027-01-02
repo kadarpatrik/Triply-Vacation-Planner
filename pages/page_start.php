@@ -19,12 +19,12 @@
             <li><a href="interests_page.php">Interests</a></li>
             <li><a href="planner_page.php">Planner</a></li>
             <li><a href="profile_page.php">Profile</a></li>
-        </ul>
-        <?php
+            <?php
         if (isset($_SESSION['user'])) {
             ?>
-            <a href="../controllers/logout_controller.php"><button class="logoutButton">Log out</button></a>
+            <li><a href="../controllers/logout_controller.php">Log out</a></li>
             <?php
         }
         ?>
+        </ul>
     </nav>
